@@ -1,0 +1,27 @@
+{
+  "projectName": "lst97.dev",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "bun",
+  "tailwind": true,
+  "addOnOptions": {
+    "drizzle": {
+      "database": "postgresql"
+    }
+  },
+  "git": true,
+  "version": 1,
+  "framework": "react-cra",
+  "chosenAddOns": [
+    "biome",
+    "nitro",
+    "start",
+    "strapi",
+    "mcp",
+    "t3env",
+    "tRPC",
+    "drizzle",
+    "paraglide",
+    "tanstack-query"
+  ]
+}
